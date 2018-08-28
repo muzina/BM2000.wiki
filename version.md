@@ -44,5 +44,6 @@
 |12弾P6|test|test|
 |12弾P7|test|test|
 |12弾P8|test|test|
+|他|test|ビックリマンBIGのアンカットシートや各種シート系|
 
 [[戻る|https://github.com/muzina/BM2000/wiki]]
