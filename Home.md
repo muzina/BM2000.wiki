@@ -7,5 +7,6 @@
   * **Wiki：　CodeやIssuesで得られた情報を見やすく公開するページ**
     * [[素材違い|https://github.com/muzina/BM2000/wiki/sozai]]
     * [[バージョン違い|https://github.com/muzina/BM2000/wiki/version]]
+    * [[パッケージの種類|https://github.com/muzina/BM2000/wiki/package]]
     * [[正誤表|https://github.com/muzina/BM2000/wiki/book_corrigenda]]
     * [[リンク|https://github.com/muzina/BM2000/wiki/link]]
