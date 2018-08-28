@@ -1,4 +1,4 @@
-## バージョン違いの簡易早見表
+### バージョン違いの簡易早見表
 
 |呼称|製造時期|概要|
 |----|----|----|
@@ -25,8 +25,24 @@
 |6弾1期|test|test|
 |6弾2期P1|test|test|
 |6弾2期P2|test|test|
-|test|test|test|
-|test|test|test|
-|test|test|test|
-|test|test|test|
+|7弾1期|test|test|
+|7弾2期|test|test|
+|7弾3期|test|test|
+|8弾P1|test|test|
+|8弾P2|test|test|
+|9弾P1|test|test|
+|9弾P2|test|test|
+|9弾P3|test|test|
+|10弾|test|test|
+|11弾P1|test|test|
+|11弾P2|test|test|
+|12弾P1|test|test|
+|12弾P2|test|test|
+|12弾P3|test|test|
+|12弾P4|test|test|
+|12弾P5|test|test|
+|12弾P6|test|test|
+|12弾P7|test|test|
+|12弾P8|test|test|
 
+[[戻る|https://github.com/muzina/BM2000/wiki]]
